@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Luxeo Admin · Waitlist</title>
+<style>
+  :root { --bg: #faf8f5; --ink: #0f0e0d; --muted: #6b6968; --accent: #8a6d3b; --border: #e8e3dc; --card: #ffffff; --green: #4a7c59; --red: #a85d5d; --blue: #4a6d8a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; font-size: 14px; }
+  .prototype-banner { background: #fff8e1; color: #8a6d3b; text-align: center; padding: 0.5rem; font-size: 0.85rem; border-bottom: 1px solid #e8dfbf; }
+  .admin-nav { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 3rem; background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+  /* Scrollbar · per permanent cross-project contrast rule: thumb >= 3:1 against bg */
+  html { scrollbar-color: var(--muted) var(--bg); scrollbar-width: thin; }
+  ::-webkit-scrollbar { width: 12px; height: 12px; background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 6px; border: 2px solid var(--bg); min-height: 40px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--ink); }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  .admin-nav .logo img { height: 24px; display: block; }
+  .admin-nav-right { display: flex; gap: 1.5rem; align-items: center; }
+  .admin-nav-right a { color: var(--ink); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.03em; }
+  .admin-nav-right a:hover { color: var(--accent); }
+  .admin-nav-right a.active { color: var(--accent); font-weight: 600; }
+  .admin-nav-right .user-pill { font-size: 0.8rem; color: var(--muted); padding: 0.3rem 0.7rem; background: var(--bg); border: 1px solid var(--border); border-radius: 3px; }
+  .admin-header { padding: 1.5rem 3rem; border-bottom: 1px solid var(--border); background: var(--card); display: flex; justify-content: space-between; align-items: center; }
+  .admin-header h1 { font-size: 1.5rem; font-weight: 500; }
+  .admin-user { font-size: 0.85rem; color: var(--muted); }
+  .toolbar { padding: 1rem 3rem; background: var(--card); border-bottom: 1px solid var(--border); display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+  .toolbar input[type="text"], .toolbar select { padding: 0.5rem 0.75rem; border: 1px solid var(--border); font-family: inherit; font-size: 0.9rem; }
+  .toolbar .counts { margin-left: auto; color: var(--muted); font-size: 0.85rem; }
+  .table-wrap { padding: 1.5rem 3rem; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); font-size: 0.85rem; }
+  th { background: var(--bg); text-align: left; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); font-weight: 600; letter-spacing: 0.03em; color: var(--muted); text-transform: uppercase; font-size: 0.7rem; }
+  td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:hover td { background: #fcfaf7; }
+  .status { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 10px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
+  .status-new { background: #fff8e1; color: #8a6d3b; }
+  .status-invited { background: #e8f4f8; color: var(--blue); }
+  .status-loggedin { background: #e8f8ee; color: var(--green); }
+  .status-inquired { background: #e8f8ee; color: var(--green); font-weight: 700; }
+  .status-declined { background: #f8e8e8; color: var(--red); }
+  .btn { background: var(--ink); color: var(--bg); border: none; padding: 0.4rem 0.8rem; font-family: inherit; font-size: 0.8rem; letter-spacing: 0.05em; cursor: pointer; border-radius: 3px; margin-right: 0.3rem; }
+  .btn:hover { background: var(--accent); }
+  .btn:disabled { background: var(--muted); cursor: default; opacity: 0.6; }
+  .btn-resend { background: var(--blue); }
+  .btn-decline { background: transparent; color: var(--red); border: 1px solid var(--red); padding: 0.35rem 0.75rem; }
+  .btn-bulk { background: var(--accent); margin-left: 1rem; }
+  .cell-note { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+  .budget { font-weight: 600; }
+  @media (max-width: 880px) { .admin-nav, .admin-header, .toolbar, .table-wrap { padding-left: 1rem; padding-right: 1rem; } .admin-nav-right { gap: 0.6rem; } .admin-nav-right a { font-size: 0.8rem; } .table-wrap { overflow-x: auto; } }
+</style>
+</head>
+<body>
+
+<header class="admin-nav">
+  <a href="index.html" class="logo" aria-label="Luxeo home"><img src="logo.svg" alt="Luxeo"></a>
+  <div class="admin-nav-right">
+    <a href="catalog.html">Catalogue</a>
+    <a href="admin.html" class="active">Admin</a>
+    <span class="user-pill">rocky@luxeo.ai</span>
+  </div>
+</header>
+
+<div class="admin-header">
+  <h1>Luxeo Admin · Waitlist</h1>
+  <div class="admin-user">Signed in as rocky@luxeo.ai</div>
+</div>
+
+<div class="toolbar">
+  <input type="text" placeholder="Search by email or keyword...">
+  <select>
+    <option>All statuses</option>
+    <option>New</option>
+    <option>Invited</option>
+    <option>Logged in</option>
+    <option>Inquired</option>
+    <option>Declined</option>
+  </select>
+  <select>
+    <option>All budgets</option>
+    <option>Under $1K</option>
+    <option>$1K-$5K</option>
+    <option>$5K-$25K</option>
+    <option>$25K+</option>
+  </select>
+  <button class="btn btn-bulk">Invite selected (0)</button>
+  <div class="counts">7 total · 3 new · 2 invited · 1 logged-in · 1 inquired</div>
+</div>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th><input type="checkbox"></th>
+      <th>Date</th>
+      <th>Email</th>
+      <th>What they're looking for</th>
+      <th>Budget</th>
+      <th>Timing</th>
+      <th>Status</th>
+      <th>Notes</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-24</td>
+      <td>sarah.k@gmail.com</td>
+      <td>Bespoke rocking horse for daughter's 5th birthday, chestnut if possible</td>
+      <td class="budget">£5,000</td>
+      <td>6 months</td>
+      <td><span class="status status-new">New</span></td>
+      <td class="cell-note">Fits Stevenson Brothers</td>
+      <td>
+        <button class="btn">Invite</button>
+        <button class="btn-decline">Decline</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-23</td>
+      <td>michael.chen@private.com</td>
+      <td>Ferrari 330 P4 scale model, prefer 1:8, display quality</td>
+      <td class="budget">$15,000-$25,000</td>
+      <td>No rush</td>
+      <td><span class="status status-new">New</span></td>
+      <td class="cell-note">Amalgam Collection match</td>
+      <td>
+        <button class="btn">Invite</button>
+        <button class="btn-decline">Decline</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-22</td>
+      <td>jennifer.wong@hotmail.com</td>
+      <td>Championship-grade Staunton set, rosewood if available</td>
+      <td class="budget">$1,000-$2,500</td>
+      <td>Within 60 days</td>
+      <td><span class="status status-invited">Invited</span></td>
+      <td class="cell-note">Invite sent 2026-12-23</td>
+      <td>
+        <button class="btn" disabled>Invited (sent 2026-12-23)</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-20</td>
+      <td>david.rao@private.com</td>
+      <td>Reference-grade refractor telescope + mount, planning long-term astrophotography setup</td>
+      <td class="budget">$20,000-$30,000</td>
+      <td>Within 6 months, patient</td>
+      <td><span class="status status-loggedin">Logged in</span></td>
+      <td class="cell-note">Astro-Physics match, browsing catalog</td>
+      <td>
+        <button class="btn" disabled>Invited (sent 2026-12-21)</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-18</td>
+      <td>priya.sharma@bigcorp.com</td>
+      <td>Collectible Winnie-the-Pooh for mother's 70th birthday gift</td>
+      <td class="budget">$500-$1,500</td>
+      <td>Within 45 days</td>
+      <td><span class="status status-inquired">Inquired</span></td>
+      <td class="cell-note">Sent inquiry on R. John Wright doll 2026-12-22. Forwarded to Seller.</td>
+      <td>
+        <button class="btn" disabled>Invited + inquired</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-15</td>
+      <td>arjun.mehta@gmail.com</td>
+      <td>Trick wooden puzzle with hidden mechanism, gift for colleague</td>
+      <td class="budget">$500-$1,500</td>
+      <td>Within 2 weeks</td>
+      <td><span class="status status-new">New</span></td>
+      <td class="cell-note">Stave Puzzles · shop reopens Jan 3</td>
+      <td>
+        <button class="btn">Invite</button>
+        <button class="btn-decline">Decline</button>
+      </td>
+    </tr>
+    <tr>
+      <td><input type="checkbox"></td>
+      <td>2026-12-10</td>
+      <td>spam@fakedomain.xyz</td>
+      <td>cheap electronics buy bulk</td>
+      <td class="budget">Low</td>
+      <td>ASAP</td>
+      <td><span class="status status-declined">Declined</span></td>
+      <td class="cell-note">Off-ICP spam</td>
+      <td>
+        <button class="btn-decline">Declined</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div style="padding: 2rem 3rem; color: var(--muted); font-size: 0.8rem; font-style: italic;">
+  Audit log: every invite send + every login is written to runs/demo-website/audit-log.csv with timestamp, email, and action.<br>
+  Rate limit: 50 invites/hr per Rocky account. 10 login attempts/min per buyer email. Invite link = signed JWT, 14-day expiry, single-use.
+</div>
+
+</body>
+</html>

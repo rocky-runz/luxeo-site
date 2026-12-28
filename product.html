@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Luxeo · Handcarved Rocking Horse</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Home","item":"https://luxeo.ai/"},
+  {"@type":"ListItem","position":2,"name":"Catalogue","item":"https://luxeo.ai/catalog.html"},
+  {"@type":"ListItem","position":3,"name":"Handcarved Rocking Horse","item":"https://luxeo.ai/product.html"}
+]}
+</script>
+<link rel="icon" type="image/svg+xml" href="diamond.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #000000; --bg-soft: #0a0a0a; --bg-card: #121212; --text: #ffffff; --text-muted: #b0b0b0; --text-dim: #808080; --accent: #DC3389; --accent-deep: #9C2150; --border: #1a1a1a; --border-mid: #2a2a2a; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', -apple-system, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .nav { padding: 18px 48px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  /* Scrollbar · permanent cross-project contrast rule */
+  html { scrollbar-color: var(--text-dim) var(--bg); scrollbar-width: thin; }
+  ::-webkit-scrollbar { width: 12px; height: 12px; background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 6px; border: 2px solid var(--bg); min-height: 40px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--text); }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  .logo img { height: 24px; }
+  .nav-right { display: flex; gap: 2rem; align-items: center; }
+  .nav-link { color: var(--text-muted); text-decoration: none; font-size: 14px; }
+  .nav-link:hover { color: var(--accent); }
+  .breadcrumb { max-width: 1200px; margin: 0 auto; padding: 18px 48px 0; font-size: 12px; color: var(--text-dim); letter-spacing: 0.04em; }
+  .breadcrumb a { color: var(--text-dim); text-decoration: none; }
+  .breadcrumb a:hover { color: var(--accent); }
+  .layout { max-width: 1200px; margin: 0 auto; padding: 28px 48px 72px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; }
+  .product-image { background: linear-gradient(135deg, #3a2a1e 0%, #6b4a2a 100%); aspect-ratio: 4/5; display: flex; align-items: center; justify-content: center; border-radius: 4px; overflow: hidden; }
+  .product-image svg { width: 55%; height: 55%; opacity: 0.7; }
+  .product-info .category { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 12px; }
+  .product-info h1 { font-size: 32px; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 18px; }
+  .price-row { display: flex; align-items: baseline; gap: 14px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 24px; flex-wrap: wrap; }
+  .price { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
+  .arrival { font-size: 13px; color: var(--accent); }
+  .meta { color: var(--text-muted); margin-bottom: 20px; font-size: 15px; line-height: 1.65; }
+  .btn { display: inline-block; background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); color: white; text-decoration: none; font-weight: 700; font-size: 15px; padding: 15px 28px; border-radius: 4px; border: none; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; font-family: inherit; width: 100%; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(220,51,137,0.35); }
+  .btn-cancel { background: transparent; color: var(--text-muted); border: 1px solid var(--border-mid); padding: 14px 24px; cursor: pointer; font-family: inherit; font-size: 14px; border-radius: 4px; }
+  .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); align-items: center; justify-content: center; z-index: 100; padding: 24px; }
+  .modal-overlay.active { display: flex; }
+  .modal { background: var(--bg); max-width: 520px; width: 100%; padding: 36px; border: 1px solid var(--border-mid); border-radius: 4px; }
+  .modal h2 { font-size: 22px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.01em; }
+  .modal .message { color: var(--text-muted); line-height: 1.65; margin-bottom: 20px; font-size: 15px; }
+  .form-row { margin-bottom: 12px; }
+  .form-row label { display: block; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 5px; font-weight: 600; }
+  .form-row input, .form-row textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border-mid); background: var(--bg-soft); color: var(--text); font-family: inherit; font-size: 14px; border-radius: 3px; }
+  .form-row input:focus, .form-row textarea:focus { outline: none; border-color: var(--accent); }
+  .form-row textarea { resize: vertical; min-height: 60px; }
+  .modal-actions { display: flex; gap: 10px; margin-top: 16px; }
+  .modal-actions .btn { flex: 1; width: auto; }
+  .site-footer { background: var(--bg-soft); border-top: 1px solid var(--border); padding: 60px 48px 24px; margin-top: 80px; }
+  .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px; max-width: 1200px; margin: 0 auto; }
+  .footer-logo img { height: 26px; display: block; margin-bottom: 20px; }
+  .footer-address { font-style: normal; color: var(--text-muted); font-size: 13px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-email { display: block; color: var(--text-muted); text-decoration: none; font-size: 13px; margin-bottom: 20px; transition: color 0.2s; }
+  .footer-email:hover { color: var(--accent); }
+  .footer-social { display: flex; gap: 12px; align-items: center; }
+  .footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--border-mid); border-radius: 50%; color: var(--text-muted); transition: border-color 0.2s, color 0.2s; }
+  .footer-social a:hover { border-color: var(--accent); color: var(--accent); }
+  .footer-social svg { width: 16px; height: 16px; }
+  .footer-col h4 { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); margin-bottom: 18px; font-weight: 600; }
+  .footer-col a { display: block; color: var(--text-muted); text-decoration: none; font-size: 14px; padding: 5px 0; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--text); }
+  .footer-bottom { max-width: 1200px; margin: 48px auto 0; padding-top: 24px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .footer-bottom .footer-legal-mini a { color: var(--text-dim); text-decoration: none; margin-left: 16px; }
+  .footer-bottom .footer-legal-mini a:hover { color: var(--text); }
+  @media (max-width: 880px) {
+    .site-footer { padding: 48px 20px 20px; margin-top: 48px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand { grid-column: 1 / -1; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .footer-bottom .footer-legal-mini a { margin-left: 0; margin-right: 16px; }
+  }
+  /* Accessibility · skip-to-main + focus-visible */
+  .skip-link { position: absolute; top: -48px; left: 12px; background: var(--accent); color: var(--text); padding: 10px 16px; z-index: 300; text-decoration: none; font-size: 14px; font-weight: 500; border-radius: 3px; transition: top 0.2s; }
+  .skip-link:focus { top: 12px; outline: 2px solid var(--text); outline-offset: 2px; }
+  *:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  button:focus-visible, a.btn:focus-visible { outline-offset: 3px; }
+  /* Mobile hamburger */
+  .nav-toggle { display: none; background: none; border: none; color: var(--text); cursor: pointer; padding: 8px; align-items: center; justify-content: center; }
+  .nav-toggle svg { width: 24px; height: 24px; }
+  .nav-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); opacity: 0; pointer-events: none; transition: opacity 0.3s; z-index: 140; }
+  .nav-overlay.open { opacity: 1; pointer-events: auto; }
+  /* Cookie consent banner */
+  .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--bg-soft); border-top: 1px solid var(--border-mid); padding: 16px 48px; display: flex; align-items: center; justify-content: space-between; gap: 20px; z-index: 290; transform: translateY(100%); transition: transform 0.3s ease; }
+  .cookie-banner.open { transform: translateY(0); }
+  .cookie-banner p { color: var(--text-muted); font-size: 13px; line-height: 1.55; margin: 0; max-width: 720px; }
+  .cookie-banner a { color: var(--accent); text-decoration: none; }
+  .cookie-banner-actions { display: flex; gap: 10px; flex-shrink: 0; }
+  .cookie-btn { font-family: inherit; font-size: 13px; padding: 9px 16px; cursor: pointer; border-radius: 3px; letter-spacing: 0.02em; }
+  .cookie-btn-reject { background: transparent; border: 1px solid var(--border-mid); color: var(--text-muted); }
+  .cookie-btn-reject:hover { border-color: var(--text-muted); color: var(--text); }
+  .cookie-btn-accept { background: var(--accent); border: 1px solid var(--accent); color: var(--text); font-weight: 500; }
+  .cookie-btn-accept:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+  @media (max-width: 1199px) { .nav { padding: 16px 32px; } .site-footer { padding: 54px 32px 24px; } .footer-grid { gap: 36px; } .layout { padding: 40px 32px; } }
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: 1fr; padding: 24px; gap: 28px; }
+    .nav, .breadcrumb { padding-left: 20px; padding-right: 20px; }
+    .nav { padding: 14px 20px; }
+    .nav-toggle { display: inline-flex; }
+    .nav-right { position: fixed; top: 0; right: 0; bottom: 0; width: 300px; max-width: 85vw; background: var(--bg); border-left: 1px solid var(--border-mid); flex-direction: column; align-items: flex-start; padding: 80px 28px 28px; gap: 22px; transform: translateX(100%); transition: transform 0.3s ease; z-index: 150; overflow-y: auto; }
+    .nav-right.open { transform: translateX(0); }
+    .nav-right .nav-link { display: block; font-size: 16px; padding: 4px 0; }
+    .cookie-banner { padding: 14px 20px; flex-direction: column; align-items: stretch; gap: 14px; }
+    .cookie-banner-actions { justify-content: flex-end; }
+    .site-footer { padding: 48px 20px 20px; margin-top: 48px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="nav">
+  <a href="index.html" class="logo" aria-label="Luxeo home"><img src="logo.svg" alt="Luxeo"></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu" onclick="luxeoToggleNav()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <div class="nav-right" id="nav-menu">
+    <a href="catalog.html" class="nav-link">Catalogue</a>
+    <a href="index.html#faq" class="nav-link">FAQ</a>
+    <span class="user-pill">member@example.com</span>
+  </div>
+</header>
+<div class="nav-overlay" onclick="luxeoToggleNav()" aria-hidden="true"></div>
+
+<div class="breadcrumb" id="main">
+  <a href="catalog.html">Catalogue</a> &raquo; Handcarved Rocking Horse
+</div>
+
+<section class="layout">
+  <div class="product-image">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 65 Q22 50 32 48 L68 48 Q78 48 82 62 L80 78 L22 78 Z" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+      <path d="M28 48 Q30 32 42 28 L58 28 Q68 25 72 35 L74 48" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+      <circle cx="42" cy="36" r="2.5" fill="rgba(255,255,255,0.75)"/>
+      <path d="M72 35 Q80 32 82 42" stroke="rgba(255,255,255,0.55)" stroke-width="1.5"/>
+      <path d="M22 78 Q15 85 20 92 L80 92 Q85 85 78 78" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+      <path d="M30 78 L30 86 M45 78 L45 86 M55 78 L55 86 M70 78 L70 86" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <div class="product-info">
+    <div class="category">Bespoke</div>
+    <h1>Handcarved Rocking Horse · Chestnut Palomino</h1>
+
+    <div class="price-row">
+      <div class="price">From $5,500</div>
+      <div class="arrival">· Verified in stock</div>
+    </div>
+
+    <p class="meta">From our vetted network. Each piece is unique. Six classical colour patterns available; custom specifications on request.</p>
+
+    <button class="btn" onclick="document.getElementById('inquiryModal').classList.add('active');">Request this piece</button>
+  </div>
+</section>
+
+<div class="modal-overlay" id="inquiryModal">
+  <div class="modal">
+    <h2>Luxeo is invitation-only.</h2>
+    <p class="message">We bring curated pieces together with our members by hand. Tell us what you are looking for and we will follow up within 48 hours.</p>
+    <form onsubmit="event.preventDefault(); document.getElementById('inquiryModal').classList.remove('active'); alert('Thank you. We will reach out within 48 hours.');">
+      <div class="form-row">
+        <label for="iname">Your name</label>
+        <input id="iname" type="text" required>
+      </div>
+      <div class="form-row">
+        <label for="iemail">Email</label>
+        <input id="iemail" type="email" required>
+      </div>
+      <div class="form-row">
+        <label for="isignal">Signal number</label>
+        <input id="isignal" type="text" placeholder="+1 555 555 5555">
+      </div>
+      <div class="form-row">
+        <label for="inote">Note</label>
+        <textarea id="inote" placeholder="What you are hoping for, your timing, anything else we should know."></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel" onclick="document.getElementById('inquiryModal').classList.remove('active');">Cancel</button>
+        <button type="submit" class="btn">Send request</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo" aria-label="Luxeo home"><img src="logo.svg" alt="Luxeo"></a>
+      <address class="footer-address">13740 N Highway 183 Ste L2 #348<br>Austin, TX 78750</address>
+      <a href="mailto:rocky@luxeo.ai" class="footer-email">rocky@luxeo.ai</a>
+      <div class="footer-social">
+        <a href="https://luxeo.ai" target="_blank" rel="noopener" aria-label="Luxeo website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a>
+        <a href="https://www.linkedin.com/company/luxeo-platforms-inc/" target="_blank" rel="noopener" aria-label="Luxeo on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.339 18.337V9.666H5.667v8.671h2.672zM7.003 8.498a1.549 1.549 0 1 0 0-3.098 1.549 1.549 0 0 0 0 3.098zm11.335 9.839v-4.955c0-2.287-1.214-3.359-2.846-3.359-1.316 0-2.052.742-2.4 1.263v-1.088h-2.653l.025.814c.005.33.012.804.012 1.381v6.944h2.665v-4.772c0-.239.017-.479.088-.65.192-.477.63-.971 1.364-.971.961 0 1.346.729 1.346 1.797v4.596h2.665z"/></svg></a>
+        <a href="https://x.com/luxeoplatforms" target="_blank" rel="noopener" aria-label="Luxeo on X"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Discover</h4><a href="index.html#how">How it works</a><a href="index.html#price-band">Where Luxeo sits</a><a href="index.html#faq">FAQ</a></div>
+    <div class="footer-col"><h4>Join</h4><a href="index.html#join">Membership</a><a href="login.html">Sign in</a><a href="index.html#waitlist">Join the waitlist</a></div>
+    <div class="footer-col"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+  </div>
+  <div class="footer-bottom">
+    <div>&copy; 2026 ProductLedCEO, LLC. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+  <p>Luxeo uses essential cookies to remember your invitation state and improve the experience. We do not sell your information. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-banner-actions">
+    <button type="button" class="cookie-btn cookie-btn-reject" onclick="luxeoCookieChoice('rejected')">Reject non-essential</button>
+    <button type="button" class="cookie-btn cookie-btn-accept" onclick="luxeoCookieChoice('accepted')">Accept all</button>
+  </div>
+</div>
+<script>
+function luxeoToggleNav() {
+  var menu = document.getElementById('nav-menu');
+  var overlay = document.querySelector('.nav-overlay');
+  var toggle = document.querySelector('.nav-toggle');
+  var opening = !menu.classList.contains('open');
+  menu.classList.toggle('open');
+  overlay.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', opening ? 'true' : 'false');
+  document.body.style.overflow = opening ? 'hidden' : '';
+}
+(function() {
+  try {
+    var consent = localStorage.getItem('luxeo-cookie-consent');
+    if (!consent) setTimeout(function() { var b = document.getElementById('cookie-banner'); if (b) b.classList.add('open'); }, 600);
+  } catch (e) {}
+})();
+function luxeoCookieChoice(choice) {
+  try { localStorage.setItem('luxeo-cookie-consent', choice); } catch (e) {}
+  var b = document.getElementById('cookie-banner'); if (b) b.classList.remove('open');
+}
+</script>
+</body>
+</html>
