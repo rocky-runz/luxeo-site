@@ -1,65 +1,782 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luxeo — A unique eCommerce platform for the AI era</title>
-  <meta name="description" content="Luxeo is a unique eCommerce platform for the AI era.">
-  <link rel="icon" type="image/svg+xml" href="assets/diamond.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <meta property="og:title" content="Luxeo — A unique eCommerce platform for the AI era">
-  <meta property="og:description" content="Luxeo is a unique eCommerce platform for the AI era.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://luxeo.ai">
-  <meta name="theme-color" content="#000000">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Luxeo · Exquisite luxury, by invitation</title>
+<meta name="description" content="Luxeo is an invitation-only marketplace of affordable luxury pieces from independent ateliers. We match each piece to a Member's taste and values.">
+
+<meta property="og:title" content="Luxeo · Exquisite luxury, by invitation">
+<meta property="og:description" content="Affordable luxury from independent ateliers. Each piece matched to your taste and values. Invitation only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luxeo.ai">
+<meta property="og:image" content="https://luxeo.ai/diamond.svg">
+<meta property="og:site_name" content="Luxeo">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Luxeo · Exquisite luxury, by invitation">
+<meta name="twitter:description" content="Affordable luxury from independent ateliers. Each piece matched to your taste and values. Invitation only.">
+<meta name="twitter:image" content="https://luxeo.ai/diamond.svg">
+
+<link rel="canonical" href="https://luxeo.ai">
+<link rel="icon" type="image/svg+xml" href="diamond.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script defer data-domain="luxeo.ai" src="https://plausible.io/js/script.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Luxeo Platforms Inc",
+  "legalName": "ProductLedCEO, LLC",
+  "url": "https://luxeo.ai",
+  "logo": "https://luxeo.ai/logo.svg",
+  "email": "rocky@luxeo.ai",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "13740 N Highway 183 Ste L2 #348",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78750",
+    "addressCountry": "US"
+  },
+  "sameAs": ["https://www.linkedin.com/company/luxeo-platforms-inc/", "https://x.com/luxeoplatforms"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Luxeo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Luxeo is an invitation-only marketplace of affordable luxury pieces from independent ateliers. Each piece is matched to a Member's taste and values across curated categories." }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is Luxeo for?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Luxeo is for Members with exquisite taste who choose fewer, better, and for independent ateliers whose story matters as much as their piece." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I become a Member?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Join the waitlist on this page. Two ways move you up the list: refer three friends or family, or receive a recommendation from an existing Member or Seller." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the matching work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You tell us what you are looking for, your budget, your timing, and your values. Luxeo matches your request to a small set of confirmed pieces from our vetted Seller network using human judgment and supporting technology. You choose from a few options." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do the pieces come from?",
+      "acceptedAnswer": { "@type": "Answer", "text": "From a vetted network of independent ateliers chosen for craft and story. We do not disclose Seller identities publicly in order to preserve the curated nature of the marketplace." }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost to be a Member?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Luxeo is free during the Beta phase. You pay only for the pieces you choose to purchase." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does shipping work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Your piece is shipped directly to you, with packaging and documentation appropriate to a luxury piece." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does international shipping and customs work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "When a piece crosses borders, the Seller declares value and handles export documentation. Duties, VAT, and customs fees are the Member's responsibility and are quoted alongside the offer so there are no surprises at delivery." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do returns work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Returns follow the policy of each Seller. You will see the applicable return window and terms alongside each offer before you confirm any purchase. Luxeo manages the resolution with you end-to-end." }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there any restrictions on who can buy or sell on Luxeo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Luxeo works with Buyers and Sellers allowed under U.S. laws. For restricted jurisdictions, see the U.S. Treasury OFAC sanctions programs at https://home.treasury.gov/policy-issues/financial-sanctions/sanctions-programs-and-country-information." }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after my invitation is accepted?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You receive a one-time sign-in link by email. You set your password on first login. You tell us what you are looking for and Luxeo provides curated matches based on your request. A few confirmed options arrive within days." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is my payment secured?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Payments are processed by Stripe. Luxeo does not store your card details. Stripe meets PCI-DSS standards used by Visa, Mastercard, American Express, and Discover." }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is behind Luxeo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Rocky Sharma, founder and CEO. Ran product P&L at $1.3 billion scale at Home Depot Supply. Hired by the co-founder of Amazon Business to lead high-quality, high-margin, highly-priced products. Over 20 years in Product Management. Forbes Thought Leader. Stanford GSB. 10x marathoner across three continents. Based in Austin, Texas." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my information private?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Please see our Privacy Policy. We do not sell your information. Access to the platform is gated behind the invitation-only Member login." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Sellers pay to rank higher?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. There is no paid placement. Matches are made on taste and fit." }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #000000;
+    --bg-soft: #0a0a0a;
+    --bg-card: #121212;
+    --text: #ffffff;
+    --text-muted: #b0b0b0;
+    --text-dim: #808080;
+    --accent: #DC3389;
+    --accent-deep: #9C2150;
+    --border: #1a1a1a;
+    --border-mid: #2a2a2a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  .nav { padding: 18px 48px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; background: rgba(0, 0, 0, 0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .nav-right { display: flex; gap: 22px; align-items: center; }
+  .nav-right .nav-link { color: var(--text-muted); text-decoration: none; font-size: 14px; letter-spacing: 0.01em; transition: color 0.2s; }
+  .nav-right .nav-link:hover { color: var(--text); }
+  /* Scrollbar · per permanent cross-project contrast rule: thumb 3:1 against bg */
+  html { scrollbar-color: var(--text-dim) var(--bg); scrollbar-width: thin; }
+  ::-webkit-scrollbar { width: 12px; height: 12px; background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 6px; border: 2px solid var(--bg); min-height: 40px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--text); }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  /* Accessibility · skip-to-main + visible focus states */
+  .skip-link { position: absolute; top: -48px; left: 12px; background: var(--accent); color: var(--text); padding: 10px 16px; z-index: 300; text-decoration: none; font-size: 14px; font-weight: 500; border-radius: 3px; transition: top 0.2s; }
+  .skip-link:focus { top: 12px; outline: 2px solid var(--text); outline-offset: 2px; }
+  *:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  button:focus-visible, a.btn:focus-visible { outline-offset: 3px; }
+  /* Mobile hamburger toggle · desktop hidden by default */
+  .nav-toggle { display: none; background: none; border: none; color: var(--text); cursor: pointer; padding: 8px; align-items: center; justify-content: center; }
+  .nav-toggle svg { width: 24px; height: 24px; }
+  .nav-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); opacity: 0; pointer-events: none; transition: opacity 0.3s; z-index: 140; }
+  .nav-overlay.open { opacity: 1; pointer-events: auto; }
+  /* Hover microanimations · subtle luxury-brand polish */
+  .pillar, .pain-card, .price-card, .cat, .step { transition: transform 0.2s ease, border-color 0.2s ease; }
+  .pillar:hover, .pain-card:hover, .price-card:hover, .cat:hover, .step:hover { transform: translateY(-2px); }
+  .pain-card:hover, .price-card:hover, .cat:hover { border-color: var(--accent); }
+  /* Cookie consent banner */
+  .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--bg-soft); border-top: 1px solid var(--border-mid); padding: 16px 48px; display: flex; align-items: center; justify-content: space-between; gap: 20px; z-index: 290; transform: translateY(100%); transition: transform 0.3s ease; }
+  .cookie-banner.open { transform: translateY(0); }
+  .cookie-banner p { color: var(--text-muted); font-size: 13px; line-height: 1.55; margin: 0; max-width: 720px; }
+  .cookie-banner a { color: var(--accent); text-decoration: none; }
+  .cookie-banner a:hover { text-decoration: underline; }
+  .cookie-banner-actions { display: flex; gap: 10px; flex-shrink: 0; }
+  .cookie-btn { font-family: inherit; font-size: 13px; padding: 9px 16px; cursor: pointer; border-radius: 3px; letter-spacing: 0.02em; }
+  .cookie-btn-reject { background: transparent; border: 1px solid var(--border-mid); color: var(--text-muted); }
+  .cookie-btn-reject:hover { border-color: var(--text-muted); color: var(--text); }
+  .cookie-btn-accept { background: var(--accent); border: 1px solid var(--accent); color: var(--text); font-weight: 500; }
+  .cookie-btn-accept:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+  .logo img.wordmark { height: 24px; width: auto; display: block; }
+  .nav-right { display: flex; gap: 2rem; align-items: center; }
+  .nav-link { color: var(--text-muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+  .nav-link:hover { color: var(--accent); }
+  .btn { display: inline-block; background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); color: white; text-decoration: none; font-weight: 700; font-size: 15px; padding: 14px 28px; border-radius: 4px; border: none; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; font-family: inherit; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(220,51,137,0.35); }
+  .btn-ghost { background: transparent; border: 1px solid var(--border-mid); color: var(--text); padding: 13px 27px; }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); background: transparent; }
+  .btn-full { width: 100%; }
+  .hero { padding: 64px 48px 40px; max-width: 1280px; margin: 0 auto; text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(ellipse at 20% 30%, rgba(220,51,137,0.08), transparent 60%), radial-gradient(ellipse at 80% 70%, rgba(156,33,80,0.06), transparent 50%); pointer-events: none; z-index: 0; }
+  .hero > * { position: relative; z-index: 1; }
+  .hero-diamond { width: 44px; height: 44px; margin: 0 auto 22px; opacity: 0.9; filter: drop-shadow(0 8px 24px rgba(220,51,137,0.4)); }
+  .hero h1 { font-size: clamp(40px, 4.6vw, 56px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.05; margin-bottom: 18px; }
+  .hero h1 .accent { background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero-sub { font-size: 18px; color: var(--text-muted); max-width: 640px; margin: 0 auto 28px; line-height: 1.6; }
+  .hero-sub strong { color: var(--text); font-weight: 600; }
+  .hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; }
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1200px; margin: 0 auto; padding-bottom: 24px; }
+  .pillar { padding: 28px 20px 24px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 4px; text-align: center; transition: border-color 0.2s, transform 0.2s; }
+  .pillar:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .pillar-img { width: 56px; height: 56px; margin: 0 auto 16px; display: block; }
+  .pillar h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.015em; white-space: nowrap; }
+  .pillar p { font-size: 13px; color: var(--text-muted); line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 600; text-align: center; margin-bottom: 14px; }
+  .section-head { font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; letter-spacing: -0.02em; text-align: center; margin-bottom: 40px; line-height: 1.15; }
+  main > section { border-top: 1px solid var(--border-mid); position: relative; }
+  main > section::before { content: ''; position: absolute; top: -1px; left: 50%; transform: translateX(-50%); width: 80px; height: 2px; background: linear-gradient(90deg, transparent, var(--accent), transparent); }
+  main > section.hero { border-top: none; }
+  main > section.hero::before { display: none; }
+  /* Price-band · Where Luxeo sits */
+  .price-band { padding: 72px 48px; max-width: 1200px; margin: 0 auto; text-align: center; }
+  .price-band-lede { color: var(--text-muted); max-width: 640px; margin: 10px auto 32px; font-size: 15px; line-height: 1.6; }
+  .price-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 8px; }
+  .price-card { padding: 32px 22px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 4px; text-align: left; }
+  .price-card-feature { background: linear-gradient(180deg, rgba(220, 51, 137, 0.08), rgba(156, 33, 80, 0.04)); border: 1px solid var(--accent); }
+  .price-tier { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 10px; font-weight: 600; }
+  .price-card-feature .price-tier { color: var(--accent); }
+  .price-figure { font-size: 24px; font-weight: 700; margin-bottom: 14px; color: var(--text); letter-spacing: -0.01em; }
+  .price-card p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+  .pain { padding: 72px 48px; max-width: 1100px; margin: 0 auto; }
+  .pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .pain-card { padding: 28px 22px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 4px; }
+  .pain-icon { width: 36px; height: 36px; color: var(--text-dim); margin-bottom: 14px; }
+  .pain-card h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+  .pain-card p { font-size: 14px; color: var(--text-muted); line-height: 1.55; }
+  .how { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 80px 48px; }
+  .how-inner { max-width: 1100px; margin: 0 auto; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px; }
+  .step { padding: 32px 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; text-align: center; }
+  .step-num { display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); color: white; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; margin-bottom: 18px; }
+  .step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.01em; }
+  .step p { font-size: 14px; color: var(--text-muted); line-height: 1.55; }
+  .example { background: var(--bg); border: 1px solid var(--border-mid); border-left: 3px solid var(--accent); padding: 24px 28px; border-radius: 0 4px 4px 0; margin-top: 8px; }
+  .example-label { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+  .example p { font-size: 15px; line-height: 1.7; color: var(--text-muted); }
+  .example p strong { color: var(--text); font-weight: 600; }
+  .play-btn { width: 72px; height: 72px; border-radius: 50%; background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; box-shadow: 0 10px 30px rgba(220,51,137,0.35); }
+  .play-btn svg { width: 28px; height: 28px; color: white; margin-left: 4px; }
+  .video-inner { display: flex; flex-direction: column; align-items: center; }
+  .cats { padding: 72px 48px; max-width: 1100px; margin: 0 auto; }
+  .cats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+  .cat { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 4px; padding: 22px 18px 18px; text-align: center; transition: border-color 0.2s, transform 0.2s; }
+  .cat:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .cat-icon { width: 30px; height: 30px; margin: 0 auto 10px; color: var(--accent); display: block; }
+  .cat-label { font-size: 13px; color: var(--text); font-weight: 600; line-height: 1.3; }
+  .waitlist { padding: 80px 48px; }
+  .waitlist-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+  .waitlist p.lede { font-size: 17px; color: var(--text-muted); margin-bottom: 36px; max-width: 580px; margin-left: auto; margin-right: auto; }
+  .waitlist-mechanics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 680px; margin: 0 auto 36px; }
+  .mech-card { padding: 24px 20px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 4px; text-align: left; }
+  .mech-icon { width: 28px; height: 28px; color: var(--accent); margin-bottom: 12px; }
+  .mech-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+  .mech-card p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+  .signups { background: var(--bg-soft); border-top: 1px solid var(--border); padding: 80px 48px; }
+  .signups-inner { max-width: 1100px; margin: 0 auto; }
+  .signups-grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 24px; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .signup-tabs { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; }
+  .signup-tab { background: transparent; color: var(--text-muted); border: 1px solid var(--border-mid); padding: 12px 22px; border-radius: 4px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+  .signup-tab.active { background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%); color: white; border-color: transparent; }
+  .signup-tab:not(.active):hover { border-color: var(--accent); color: var(--accent); }
+  .signup-card.hidden { display: none; }
+  .signup-card { background: var(--bg); padding: 36px 28px; border: 1px solid var(--border); border-radius: 4px; display: flex; flex-direction: column; transition: border-color 0.2s, transform 0.2s; }
+  .signup-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+  .signup-eyebrow { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 12px; }
+  .signup-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.01em; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .signup-card .tagline { color: var(--text-muted); font-size: 14px; line-height: 1.55; margin-bottom: 24px; font-style: italic; }
+  .form-row { margin-bottom: 14px; }
+  .form-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .form-row label { display: block; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 6px; font-weight: 600; }
+  .form-row input, .form-row textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border-mid); background: var(--bg-soft); color: var(--text); font-family: inherit; font-size: 14px; border-radius: 3px; }
+  .form-row input:focus, .form-row textarea:focus { outline: none; border-color: var(--accent); }
+  .form-row textarea { resize: vertical; min-height: 60px; }
+  .form-hint { font-size: 11px; color: var(--text-dim); margin-top: 4px; }
+  .faq { padding: 80px 48px; max-width: 900px; margin: 0 auto; }
+  .faq-list { margin-top: 32px; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .faq-item summary { cursor: pointer; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; padding-right: 30px; position: relative; list-style: none; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: '+'; position: absolute; right: 0; top: 0; color: var(--accent); font-size: 24px; font-weight: 400; line-height: 1; transition: transform 0.2s; }
+  .faq-item[open] summary::after { content: ''; width: 14px; height: 2px; background: var(--accent); top: 10px; right: 2px; }
+  .faq-item p { color: var(--text-muted); font-size: 15px; line-height: 1.7; margin-top: 12px; }
+  /* Footer · multi-column, design best practice */
+  .site-footer { background: var(--bg-soft); border-top: 1px solid var(--border); padding: 60px 48px 24px; margin-top: 80px; }
+  .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px; max-width: 1200px; margin: 0 auto; }
+  .footer-logo img { height: 26px; display: block; margin-bottom: 20px; }
+  .footer-address { font-style: normal; color: var(--text-muted); font-size: 13px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-email { display: block; color: var(--text-muted); text-decoration: none; font-size: 13px; margin-bottom: 20px; transition: color 0.2s; }
+  .footer-email:hover { color: var(--accent); }
+  .footer-social { display: flex; gap: 12px; align-items: center; }
+  .footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--border-mid); border-radius: 50%; color: var(--text-muted); transition: border-color 0.2s, color 0.2s; }
+  .footer-social a:hover { border-color: var(--accent); color: var(--accent); }
+  .footer-social svg { width: 16px; height: 16px; }
+  .footer-col h4 { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); margin-bottom: 18px; font-weight: 600; }
+  .footer-col a { display: block; color: var(--text-muted); text-decoration: none; font-size: 14px; padding: 5px 0; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--text); }
+  .footer-bottom { max-width: 1200px; margin: 48px auto 0; padding-top: 24px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 12px; letter-spacing: 0.02em; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .footer-bottom .footer-legal-mini a { color: var(--text-dim); text-decoration: none; margin-left: 16px; }
+  .footer-bottom .footer-legal-mini a:hover { color: var(--text); }
+  /* Laptop + landscape-tablet mid-breakpoint (1024-1199) */
+  @media (max-width: 1199px) {
+    .nav { padding: 16px 32px; }
+    .site-footer { padding: 54px 32px 24px; }
+    .hero { padding: 72px 32px 40px; }
+    .pain, .price-band, .how, .waitlist, .signups, .cats, .faq { padding: 60px 32px; }
+    .pillars { gap: 16px; }
+    .price-cards, .pain-grid { gap: 16px; }
+    .footer-grid { gap: 36px; }
+  }
+  @media (max-width: 880px) {
+    .nav { padding: 14px 20px; }
+    .nav-right { gap: 12px; }
+    .nav-right .nav-link { display: none; }
+    .hero { padding: 48px 20px 32px; }
+    .pillars, .steps, .pain-grid { grid-template-columns: 1fr; }
+    .how, .waitlist, .signups, .pain, .cats, .faq, .price-band { padding-left: 20px; padding-right: 20px; }
+    .price-cards { grid-template-columns: 1fr; }
+    .site-footer { padding: 48px 20px 20px; margin-top: 48px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand { grid-column: 1 / -1; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .footer-bottom .footer-legal-mini a { margin-left: 0; margin-right: 16px; }
+    /* Mobile hamburger menu takes over */
+    .nav-toggle { display: inline-flex; }
+    .nav-right { position: fixed; top: 0; right: 0; bottom: 0; width: 300px; max-width: 85vw; background: var(--bg); border-left: 1px solid var(--border-mid); flex-direction: column; align-items: flex-start; padding: 80px 28px 28px; gap: 22px; transform: translateX(100%); transition: transform 0.3s ease; z-index: 150; overflow-y: auto; }
+    .nav-right.open { transform: translateX(0); }
+    .nav-right .nav-link { display: block; font-size: 16px; padding: 4px 0; }
+    .nav-right .btn { width: 100%; text-align: center; }
+    .cookie-banner { padding: 14px 20px; flex-direction: column; align-items: stretch; gap: 14px; }
+    .cookie-banner-actions { justify-content: flex-end; }
+    .waitlist-mechanics, .signups-grid { grid-template-columns: 1fr; }
+    .signup-card h3 { font-size: 18px; white-space: normal; }
+    .cats-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
 </head>
 <body>
-  <header class="nav">
-    <a href="/" class="logo" aria-label="Luxeo home">
-      <img src="assets/logo.svg" alt="Luxeo" class="logo-word">
-    </a>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <h1>A unique eCommerce platform<br>for the <span class="accent">AI era</span>.</h1>
-        <a href="mailto:rocky@luxeo.ai" class="cta">rocky@luxeo.ai</a>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <img src="assets/diamond.svg" alt="" class="diamond">
-      </div>
-    </section>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-    <section class="signups">
-      <div class="signups-grid">
-        <div class="signup-card">
-          <h2>Sign up for Sellers</h2>
-          <p>If you are a small or medium-sized Seller of luxury products, email us to get registered on our unique eCommerce platform for the AI era.</p>
-          <a href="mailto:rocky@luxeo.ai" class="cta">rocky@luxeo.ai</a>
-        </div>
-        <div class="signup-card">
-          <h2>Sign up for Buyers</h2>
-          <p>If you are interested in unique luxury products from small businesses, email us to get registered on our unique eCommerce platform for the AI era.</p>
-          <a href="mailto:rocky@luxeo.ai" class="cta">rocky@luxeo.ai</a>
-        </div>
-      </div>
-    </section>
+<header class="nav">
+  <a href="index.html" class="logo" aria-label="Luxeo home"><img src="logo.svg" alt="Luxeo" class="wordmark"></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu" onclick="luxeoToggleNav()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <div class="nav-right" id="nav-menu">
+    <a href="#how" class="nav-link">How it works</a>
+    <a href="#price-band" class="nav-link">Where Luxeo sits</a>
+    <a href="#join" class="nav-link">Membership</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <a href="#waitlist" class="btn">Join the waitlist</a>
+  </div>
+</header>
+<div class="nav-overlay" onclick="luxeoToggleNav()" aria-hidden="true"></div>
 
-    <section class="about">
-      <h2>Who we are</h2>
-      <p>We are a unique eCommerce platform for the AI era focused on luxury products.</p>
-    </section>
-  </main>
+<main id="main">
 
-  <footer>
-    <div class="footer-inner">
-      <a href="mailto:rocky@luxeo.ai" class="footer-email">rocky@luxeo.ai</a>
-      <div class="footer-copy">© 2026 Luxeo. All rights reserved.</div>
+<section class="hero">
+  <img src="diamond.svg" alt="" class="hero-diamond">
+  <h1>Exquisite luxury,<br><span class="accent">by invitation.</span></h1>
+  <p class="hero-sub">Affordable luxury from independent ateliers. Exceptional quality. Each piece matched to your <strong>taste</strong> and <strong>values</strong>.</p>
+  <div class="hero-cta">
+    <a href="#waitlist" class="btn">Join the waitlist</a>
+    <a href="#how" class="btn btn-ghost">How it works</a>
+  </div>
+
+  <div class="pillars">
+
+    <div class="pillar">
+      <svg class="pillar-img" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DC3389"/><stop offset="1" stop-color="#9C2150"/></linearGradient></defs>
+        <circle cx="28" cy="30" r="16" fill="url(#g1)" opacity="0.15"/>
+        <circle cx="28" cy="30" r="16" stroke="url(#g1)" stroke-width="3" fill="none"/>
+        <path d="M28 22 L22 30 L28 38 L34 30 Z" fill="url(#g1)"/>
+        <path d="M28 22 L34 30 M22 30 L34 30" stroke="#ffffff" stroke-width="0.8" opacity="0.5"/>
+        <line x1="40" y1="42" x2="58" y2="60" stroke="url(#g1)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="59" cy="61" r="3" fill="url(#g1)"/>
+      </svg>
+      <h3>Curated by taste, not by ads</h3>
+      <p>Picked with judgment. Never by ads.</p>
     </div>
-  </footer>
+
+    <div class="pillar">
+      <svg class="pillar-img" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DC3389"/><stop offset="1" stop-color="#9C2150"/></linearGradient></defs>
+        <circle cx="36" cy="36" r="24" fill="url(#g2)" opacity="0.12"/>
+        <circle cx="36" cy="36" r="24" stroke="url(#g2)" stroke-width="2.5"/>
+        <path d="M24 37 L32 46 L48 28" stroke="url(#g2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <h3>Live inventory, verified</h3>
+      <p>Confirmed in stock before we offer it.</p>
+    </div>
+
+    <div class="pillar">
+      <svg class="pillar-img" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DC3389"/><stop offset="1" stop-color="#9C2150"/></linearGradient></defs>
+        <path d="M18 24 L28 10 L44 10 L54 24 L36 60 Z" fill="url(#g3)" opacity="0.2" stroke="url(#g3)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M18 24 L54 24" stroke="url(#g3)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M28 10 L36 24 L44 10 M28 10 L36 60 L44 10 M18 24 L36 60 L54 24" stroke="url(#g3)" stroke-width="1.2" stroke-linejoin="round" opacity="0.8"/>
+      </svg>
+      <h3>Matched to your taste and values</h3>
+      <p>Rewarded for buying with people you trust.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="pain">
+  <div class="eyebrow">What breaks today</div>
+  <h2 class="section-head">Three paths that don't close the loop.</h2>
+  <div class="pain-grid">
+    <div class="pain-card">
+      <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <h4>Marketplaces &amp; Internet search</h4>
+      <p>Rank by ads, not by taste. Results are sorted by what someone paid to appear, not by what suits you.</p>
+    </div>
+    <div class="pain-card">
+      <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <h4>Email &amp; phone</h4>
+      <p>Replies stall or arrive days later. Small teams run lean; craft comes first, inbox second.</p>
+    </div>
+    <div class="pain-card">
+      <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+      <h4>AI chat assistants</h4>
+      <p>Suggest by popularity and ads, not necessarily by your taste. Inventory is not verified.</p>
+    </div>
+  </div>
+</section>
+
+<section class="price-band" id="price-band">
+  <div class="eyebrow">Where Luxeo sits</div>
+  <h2 class="section-head">Between mass-market and top-tier luxury.</h2>
+  <p class="price-band-lede">Luxeo lives in a band most Members didn't know they wanted. Pieces with craft and story, curated by Luxeo's team and matched to your taste before they reach you.</p>
+  <div class="price-cards">
+    <div class="price-card">
+      <div class="price-tier">Mass-market</div>
+      <p>Plentiful. Mass-produced. Logos over craft. Stories buried beneath volume. Available anywhere.</p>
+    </div>
+    <div class="price-card price-card-feature">
+      <div class="price-tier">Luxeo</div>
+      <p>Independent ateliers. Verified inventory. Matched to your taste and values. Discreetly delivered.</p>
+    </div>
+    <div class="price-card">
+      <div class="price-tier">Top-tier luxury brands</div>
+      <p>Famous luxury names with long waitlists and limited stock. Priced at the top of the market.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="how-inner">
+    <div class="eyebrow">How it works</div>
+    <h2 class="section-head">Three steps. Nothing more.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Tell us what you want</h3>
+        <p>A piece, an occasion, a style. One short request.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>We find the match</h3>
+        <p>Curated from our vetted network. A few confirmed options to choose from.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>It arrives</h3>
+        <p>Delivered to you, discreetly.</p>
+      </div>
+    </div>
+
+    <div class="example">
+      <div class="example-label">For instance</div>
+      <p>A Member who collects <strong>quiet heirlooms for her children</strong>, things that outlast fashion, asks for a <strong>handcarved rocking horse in chestnut, around $3,800, by March</strong>. Luxeo matches her to <strong>three ateliers</strong>, one from <strong>Wisconsin, USA</strong>, one from <strong>Manchester, UK</strong>, and one from <strong>Vienna, Austria</strong>, each preserving a near-lost craft tradition in its own way. Her values align. A few confirmed options arrive for her to choose from, with variety and freedom of choice. The piece arrives in time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Categories section hidden during Beta per Rocky-directive 2026-12-27 · restore when multi-category rollout begins -->
+<!--
+<section class="cats">
+  <div class="eyebrow">Our curated categories</div>
+  <h2 class="section-head">Nine worlds carefully chosen.</h2>
+  <div class="cats-grid">
+    <div class="cat">
+      <div class="cat-label">Apparel &amp; accessories</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Health &amp; personal care</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Auto &amp; parts</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Toys &amp; hobby</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Computer &amp; accessories</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Consumer electronics</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Books &amp; music</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Furniture &amp; home furnishings</div>
+    </div>
+    <div class="cat">
+      <div class="cat-label">Office equipment &amp; supplies</div>
+    </div>
+  </div>
+</section>
+-->
+
+<section class="waitlist" id="waitlist">
+  <div class="waitlist-inner">
+    <div class="eyebrow">Membership</div>
+    <h2 class="section-head">An exclusive, invited circle.</h2>
+    <p class="lede">Luxeo is not open to the public. Members and Sellers join by invitation. Two ways to move up the circle:</p>
+    <div class="waitlist-mechanics">
+      <div class="mech-card">
+        <svg class="mech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h4>Bring three</h4>
+        <p>Refer three friends or family and your position moves up.</p>
+      </div>
+      <div class="mech-card">
+        <svg class="mech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 15 2 2 4-4"/><path d="M21.801 10A10 10 0 1 1 17 3.335"/></svg>
+        <h4>Be vouched for</h4>
+        <p>A recommendation from an existing Member or Seller moves you to the front.</p>
+      </div>
+    </div>
+    <a href="#join" class="btn">Request your invitation</a>
+  </div>
+</section>
+
+<section class="signups" id="join">
+  <div class="signups-inner">
+    <div class="eyebrow">Join the waitlist</div>
+    <h2 class="section-head">Which describes you?</h2>
+
+    <div class="signup-tabs">
+      <button class="signup-tab active" data-tab="member" onclick="luxeoShowTab('member')">I want to buy</button>
+      <button class="signup-tab" data-tab="seller" onclick="luxeoShowTab('seller')">I make or sell luxury pieces</button>
+    </div>
+
+    <div class="signups-grid">
+
+      <div class="signup-card" data-card="member">
+        <div class="signup-eyebrow">Member</div>
+        <h3>Member with exquisite taste &amp; personality.</h3>
+        <p class="tagline">You choose fewer, better. You know the difference. You pay for quality.</p>
+        <form action="https://formsubmit.co/rocky@luxeo.ai" method="POST">
+          <input type="hidden" name="_subject" value="Luxeo waitlist · Member signup">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://luxeo.ai/?signup=received#waitlist">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-row"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" required></div>
+          <div class="form-row"><label for="m-email">Email</label><input id="m-email" name="email" type="email" required></div>
+          <div class="form-row"><label for="m-signal">Signal number</label><input id="m-signal" name="signal" type="text" placeholder="+1 555 555 5555"><div class="form-hint">Signal preferred for privacy and personal matching conversations.</div></div>
+          <div class="form-two-col">
+            <div class="form-row"><label for="m-city">City</label><input id="m-city" name="city" type="text"></div>
+            <div class="form-row"><label for="m-country">Country</label><input id="m-country" name="country" type="text"></div>
+          </div>
+          <div class="form-row"><label for="m-taste">What moves you</label><textarea id="m-taste" name="taste" placeholder="Your taste, the kind of piece that stops you, what you already collect."></textarea></div>
+          <div class="form-row"><label for="m-values">Your values in one line</label><input id="m-values" name="values" type="text" placeholder="What you stand for when you choose a piece."></div>
+          <input type="hidden" name="type" value="Member">
+          <div class="form-hint" style="margin-top: 8px; margin-bottom: 18px;">We review every request and respond within 3 business days. You will set up your account when your invitation is accepted.</div>
+          <button type="submit" class="btn btn-full">Request your Member invitation</button>
+        </form>
+      </div>
+
+      <div class="signup-card hidden" data-card="seller">
+        <div class="signup-eyebrow">Seller</div>
+        <h3>Seller with exquisite story &amp; quality.</h3>
+        <p class="tagline">Where your story matters as much as your piece.</p>
+        <form action="https://formsubmit.co/rocky@luxeo.ai" method="POST">
+          <input type="hidden" name="_subject" value="Luxeo waitlist · Seller signup">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://luxeo.ai/?signup=received#waitlist">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-row"><label for="s-brand">Brand or atelier name</label><input id="s-brand" name="brand" type="text" required></div>
+          <div class="form-row"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required></div>
+          <div class="form-row"><label for="s-signal">Signal number</label><input id="s-signal" name="signal" type="text" placeholder="+1 555 555 5555"><div class="form-hint">Signal preferred for Seller conversations.</div></div>
+          <div class="form-two-col">
+            <div class="form-row"><label for="s-city">City</label><input id="s-city" name="city" type="text"></div>
+            <div class="form-row"><label for="s-country">Country</label><input id="s-country" name="country" type="text"></div>
+          </div>
+          <div class="form-row"><label for="s-story">Your brand story</label><textarea id="s-story" name="brand_story" placeholder="Why your atelier exists beyond selling. The craft, the people, the continuity."></textarea></div>
+          <div class="form-row"><label for="s-quality">What sets your quality apart</label><input id="s-quality" name="quality_differentiator" type="text" placeholder="One line on what a Member will feel that others cannot match."></div>
+          <input type="hidden" name="type" value="Seller">
+          <div class="form-hint" style="margin-top: 8px; margin-bottom: 18px;">We review every request and respond within 3 business days. You will set up your account when your invitation is accepted.</div>
+          <button type="submit" class="btn btn-full">Request your Seller invitation</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="eyebrow">FAQ</div>
+  <h2 class="section-head">Questions, answered.</h2>
+  <div class="faq-list">
+
+    <details class="faq-item">
+      <summary>What is Luxeo?</summary>
+      <p>Luxeo is an invitation-only marketplace of affordable luxury pieces from independent ateliers. Each piece is matched to a Member's taste and values across curated categories.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Who is Luxeo for?</summary>
+      <p>Luxeo is for Members with exquisite taste who choose fewer, better, and for independent ateliers whose story matters as much as their piece.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do I become a Member?</summary>
+      <p>Join the waitlist on this page. Two ways move you up the list: refer three friends or family, or receive a recommendation from an existing Member or Seller.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How does the matching work?</summary>
+      <p>You tell us what you are looking for, your budget, your timing, and your values. Luxeo matches your request to a small set of confirmed pieces from our vetted Seller network using human judgment and supporting technology. You choose from a few options.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Where do the pieces come from?</summary>
+      <p>From a vetted network of independent ateliers chosen for craft and story. We do not disclose Seller identities publicly in order to preserve the curated nature of the marketplace.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What does it cost to be a Member?</summary>
+      <p>Luxeo is free during the Beta phase. You pay only for the pieces you choose to purchase.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How does shipping work?</summary>
+      <p>Your piece is shipped directly to you, with packaging and documentation appropriate to a luxury piece.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How does international shipping and customs work?</summary>
+      <p>When a piece crosses borders, the Seller declares value and handles export documentation. Duties, VAT, and customs fees are the Member's responsibility and are quoted alongside the offer so there are no surprises at delivery.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do returns work?</summary>
+      <p>Returns follow the policy of each Seller. You will see the applicable return window and terms alongside each offer before you confirm any purchase. Luxeo manages the resolution with you end-to-end.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Are there any restrictions on who can buy or sell on Luxeo?</summary>
+      <p>Luxeo works with Buyers and Sellers allowed under U.S. laws. For restricted jurisdictions, see the <a href="https://home.treasury.gov/policy-issues/financial-sanctions/sanctions-programs-and-country-information" target="_blank" rel="noopener" style="color: var(--accent);">U.S. Treasury OFAC sanctions programs</a>.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What happens after my invitation is accepted?</summary>
+      <p>You receive a one-time sign-in link by email. You set your password on first login. You tell us what you are looking for and Luxeo provides curated matches based on your request. A few confirmed options arrive within days.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How is my payment secured?</summary>
+      <p>Payments are processed by Stripe. Luxeo does not store your card details. Stripe meets PCI-DSS standards used by Visa, Mastercard, American Express, and Discover.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Who is behind Luxeo?</summary>
+      <p>Rocky Sharma, founder and CEO. Ran product P&amp;L at $1.3 billion scale at Home Depot Supply. Hired by the co-founder of Amazon Business to lead high-quality, high-margin, highly-priced products. Over 20 years in Product Management. Forbes Thought Leader. Stanford GSB. 10x marathoner across three continents. Based in Austin, Texas.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Is my information private?</summary>
+      <p>Yes. Please see our <a href="privacy.html" style="color: var(--accent);">Privacy Policy</a>. We do not sell your information. Access to the platform is gated behind the invitation-only Member login.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Do Sellers pay to rank higher?</summary>
+      <p>No. There is no paid placement. Matches are made on taste and fit.</p>
+    </details>
+
+  </div>
+</section>
+
+</main>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+  <p>Luxeo uses localStorage to remember your invitation state. We don't set tracking cookies and we don't sell your information. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-banner-actions">
+    <button type="button" class="cookie-btn cookie-btn-reject" onclick="luxeoCookieChoice('rejected')">Reject non-essential</button>
+    <button type="button" class="cookie-btn cookie-btn-accept" onclick="luxeoCookieChoice('accepted')">Accept all</button>
+  </div>
+</div>
+
+<script>
+// Mobile hamburger toggle
+function luxeoToggleNav() {
+  var menu = document.getElementById('nav-menu');
+  var overlay = document.querySelector('.nav-overlay');
+  var toggle = document.querySelector('.nav-toggle');
+  var opening = !menu.classList.contains('open');
+  menu.classList.toggle('open');
+  overlay.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', opening ? 'true' : 'false');
+  document.body.style.overflow = opening ? 'hidden' : '';
+}
+// Cookie consent (shows once if no prior choice; choice persisted in localStorage)
+(function() {
+  try {
+    var consent = localStorage.getItem('luxeo-cookie-consent');
+    if (!consent) {
+      setTimeout(function() {
+        var banner = document.getElementById('cookie-banner');
+        if (banner) banner.classList.add('open');
+      }, 600);
+    }
+  } catch (e) { /* localStorage unavailable; skip banner */ }
+})();
+function luxeoCookieChoice(choice) {
+  try { localStorage.setItem('luxeo-cookie-consent', choice); } catch (e) {}
+  var banner = document.getElementById('cookie-banner');
+  if (banner) banner.classList.remove('open');
+}
+function luxeoShowTab(tab) {
+  document.querySelectorAll('.signup-tab').forEach(function(el) {
+    el.classList.toggle('active', el.getAttribute('data-tab') === tab);
+  });
+  document.querySelectorAll('.signup-card').forEach(function(el) {
+    el.classList.toggle('hidden', el.getAttribute('data-card') !== tab);
+  });
+}
+</script>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo" aria-label="Luxeo home"><img src="logo.svg" alt="Luxeo"></a>
+      <address class="footer-address">
+        13740 N Highway 183 Ste L2 #348<br>
+        Austin, TX 78750
+      </address>
+      <a href="mailto:rocky@luxeo.ai" class="footer-email">rocky@luxeo.ai</a>
+      <div class="footer-social">
+        <a href="https://luxeo.ai" target="_blank" rel="noopener" aria-label="Luxeo website">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/company/luxeo-platforms-inc/" target="_blank" rel="noopener" aria-label="Luxeo on LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.339 18.337V9.666H5.667v8.671h2.672zM7.003 8.498a1.549 1.549 0 1 0 0-3.098 1.549 1.549 0 0 0 0 3.098zm11.335 9.839v-4.955c0-2.287-1.214-3.359-2.846-3.359-1.316 0-2.052.742-2.4 1.263v-1.088h-2.653l.025.814c.005.33.012.804.012 1.381v6.944h2.665v-4.772c0-.239.017-.479.088-.65.192-.477.63-.971 1.364-.971.961 0 1.346.729 1.346 1.797v4.596h2.665z"/></svg>
+        </a>
+        <a href="https://x.com/luxeoplatforms" target="_blank" rel="noopener" aria-label="Luxeo on X">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Discover</h4>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#price-band">Where Luxeo sits</a>
+      <a href="index.html#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h4>Join</h4>
+      <a href="index.html#join">Membership</a>
+      <a href="index.html#waitlist">Join the waitlist</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>&copy; 2026 ProductLedCEO, LLC. All rights reserved.</div>
+  </div>
+</footer>
+
 </body>
 </html>
