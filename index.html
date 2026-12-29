@@ -567,13 +567,13 @@
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <div class="form-row"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" required></div>
           <div class="form-row"><label for="m-email">Email</label><input id="m-email" name="email" type="email" required></div>
-          <div class="form-row"><label for="m-signal">Signal number</label><input id="m-signal" name="signal" type="text" placeholder="+1 555 555 5555"><div class="form-hint">Signal preferred for privacy and personal matching conversations.</div></div>
+          <div class="form-row"><label for="m-signal">Signal number</label><input id="m-signal" name="signal" type="text" placeholder="+1 555 555 5555" required><div class="form-hint">Signal preferred for privacy and personal matching conversations.</div></div>
           <div class="form-two-col">
-            <div class="form-row"><label for="m-city">City</label><input id="m-city" name="city" type="text"></div>
-            <div class="form-row"><label for="m-country">Country</label><input id="m-country" name="country" type="text"></div>
+            <div class="form-row"><label for="m-city">City</label><input id="m-city" name="city" type="text" required></div>
+            <div class="form-row"><label for="m-country">Country</label><input id="m-country" name="country" type="text" required></div>
           </div>
-          <div class="form-row"><label for="m-taste">What moves you</label><textarea id="m-taste" name="taste" placeholder="Your taste, the kind of piece that stops you, what you already collect."></textarea></div>
-          <div class="form-row"><label for="m-values">Your values in one line</label><input id="m-values" name="values" type="text" placeholder="What you stand for when you choose a piece."></div>
+          <div class="form-row"><label for="m-taste">What moves you</label><textarea id="m-taste" name="taste" placeholder="Your taste, the kind of piece that stops you, what you already collect." required></textarea></div>
+          <div class="form-row"><label for="m-values">Your values in one line</label><input id="m-values" name="values" type="text" placeholder="What you stand for when you choose a piece." required></div>
           <input type="hidden" name="type" value="Member">
           <div class="form-hint" style="margin-top: 8px; margin-bottom: 18px;">We review every request and respond within 3 business days. You will set up your account when your invitation is accepted.</div>
           <button type="submit" class="btn btn-full">Request your Member invitation</button>
@@ -592,13 +592,13 @@
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <div class="form-row"><label for="s-brand">Brand or atelier name</label><input id="s-brand" name="brand" type="text" required></div>
           <div class="form-row"><label for="s-email">Email</label><input id="s-email" name="email" type="email" required></div>
-          <div class="form-row"><label for="s-signal">Signal number</label><input id="s-signal" name="signal" type="text" placeholder="+1 555 555 5555"><div class="form-hint">Signal preferred for Seller conversations.</div></div>
+          <div class="form-row"><label for="s-signal">Signal number</label><input id="s-signal" name="signal" type="text" placeholder="+1 555 555 5555" required><div class="form-hint">Signal preferred for Seller conversations.</div></div>
           <div class="form-two-col">
-            <div class="form-row"><label for="s-city">City</label><input id="s-city" name="city" type="text"></div>
-            <div class="form-row"><label for="s-country">Country</label><input id="s-country" name="country" type="text"></div>
+            <div class="form-row"><label for="s-city">City</label><input id="s-city" name="city" type="text" required></div>
+            <div class="form-row"><label for="s-country">Country</label><input id="s-country" name="country" type="text" required></div>
           </div>
-          <div class="form-row"><label for="s-story">Your brand story</label><textarea id="s-story" name="brand_story" placeholder="Why your atelier exists beyond selling. The craft, the people, the continuity."></textarea></div>
-          <div class="form-row"><label for="s-quality">What sets your quality apart</label><input id="s-quality" name="quality_differentiator" type="text" placeholder="One line on what a Member will feel that others cannot match."></div>
+          <div class="form-row"><label for="s-story">Your brand story</label><textarea id="s-story" name="brand_story" placeholder="Why your atelier exists beyond selling. The craft, the people, the continuity." required></textarea></div>
+          <div class="form-row"><label for="s-quality">What sets your quality apart</label><input id="s-quality" name="quality_differentiator" type="text" placeholder="One line on what a Member will feel that others cannot match." required></div>
           <input type="hidden" name="type" value="Seller">
           <div class="form-hint" style="margin-top: 8px; margin-bottom: 18px;">We review every request and respond within 3 business days. You will set up your account when your invitation is accepted.</div>
           <button type="submit" class="btn btn-full">Request your Seller invitation</button>
